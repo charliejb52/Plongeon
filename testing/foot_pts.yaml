@@ -1,0 +1,20 @@
+# Hand-clicked heel / toe pixels (stand-in for RTMW foot keypoints).
+# Coordinates are full-resolution pixels in the UPRIGHT frame, i.e. after the EXIF
+# orientation is applied (cv2.imread does this by default). Accuracy ~ +-20 px.
+# on_board: false marks a lifted foot. Its pixels still occlude the board, so it is
+# used for masking, but mapping it through the board homography is meaningless.
+frames:
+  hurdle_armsdown_1:
+    - { name: L, heel: [2170, 4052], toe: [1857, 3801], on_board: true }
+    - { name: R, heel: [2903, 3849], toe: [3092, 4691], on_board: false }
+  hurdle_armsdown_3:
+    - { name: L, heel: [2940, 4610], toe: [2646, 4350], on_board: true }
+  hurdle_armsdown_4:
+    - { name: L, heel: [2257, 4011], toe: [1946, 3765], on_board: true }
+    - { name: R, heel: [2825, 4193], toe: [2771, 4257], on_board: true } # heel raised, toe hidden: toe is a guess
+  hurdle_armsup_1:
+    - { name: L, heel: [2760, 4720], toe: [2560, 4500], on_board: true }
+    - { name: R, heel: [3086, 3319], toe: [3060, 3871], on_board: false }
+  hurdle_armsup_2:
+    - { name: L, heel: [2036, 5432], toe: [1717, 5173], on_board: true }
+    - { name: R, heel: [2096, 3799], toe: [2076, 4157], on_board: false }
