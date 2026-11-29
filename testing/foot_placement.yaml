@@ -1,0 +1,18 @@
+# Tape-measured foot positions on the board for the photos in measured-photos/sample_N.png.
+# Board frame (board_spec.yaml), units mm:
+#   x: distance back from the tip edge (toward the fulcrum)
+#   y: distance left of the centreline, looking from the fulcrum toward the tip
+#      (image-left is +, image-right is -). Converted from the measured distance d
+#      to the left edge via y = 249 - d.
+units: mm
+frames:
+  sample_1:
+    - { name: L, toe: [165.1, 33.1], heel: [419.1, 20.4], on_board: true }
+  sample_2:
+    - { name: L, toe: [146.05, -30.4], heel: [393.7, -36.75], on_board: true }
+  sample_3:
+    - { name: L, toe: [304.8, 83.9], heel: [552.45, 58.5], on_board: true }
+  sample_4:
+    - { name: L, toe: [304.8, 83.9], heel: [552.45, 58.5], on_board: true } # identical to sample_3 in source
+  sample_5:
+    - { name: L, toe: [177.8, -43.1], heel: [425.45, -55.8], on_board: true }

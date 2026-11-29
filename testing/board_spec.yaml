@@ -1,12 +1,12 @@
 units: mm
 frame:
-  { origin: tip_edge_centre, x: toward_fulcrum, y: left_of_centreline_from_tip }
+  { origin: tip_edge_centre, x: toward_fulcrum, y: left_of_centreline_from_fulcrum }
 board: { width: 498, length: 4877 }
 reference_points:
   TL: [0, 249]
   TR: [0, -249]
-  SL: [533, 249] # approximate: published "21 in back from tip"
-  SR: [533, -249]
+  SL: [718, 249] # approximate: 28.25 measured
+  SR: [718, -249]
 lines: { left: "y=249", right: "y=-249", tip: "x=0" }
 slot_field_end_rule: "line through rear ends of rearmost slot nearest each edge"
 approximate: [SL, SR]
